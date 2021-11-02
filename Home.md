@@ -14,11 +14,11 @@ First of all it is recommended to update the Pi:
 
 After that you can install [mosquitto](https://mosquitto.org/)
 
-- 'apt-get install -y mosquitto mosquitto-clients'
+- `apt-get install -y mosquitto mosquitto-clients`
 
 To start the MQTT-service at any startup of the Pi, you have to enable it.
 
-- 'systemctl enable mosquitto.service'
+- `systemctl enable mosquitto.service`
 
 After rebooting the RaspberryPi the MQTT-service should run.
 
