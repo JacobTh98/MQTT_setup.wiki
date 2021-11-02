@@ -32,7 +32,7 @@ To _publish_ or _subscribe_ to a _topic_, you can now use the scripts I provided
 - **mqq_subscribe.py**
 - **mqq_subscribe.py**
 
-The only thing you have to add is the IP:
+The only thing you have to add is the IP.
 You get it with the command on: 
 - Linux: `ifconfig`
 - Windows: `netstat`
@@ -43,5 +43,18 @@ And the standart port `1883`.
 It is possible to visualise and spectate the data traffic with [Node-Red](https://nodered.org/)
 
 To install and run it is even possible to use the same Pi as for the MQTT-service.
+Running the following command will download and run the script. 
+If you want to review the contents of the script first, you can view it on [Github](https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered).
+- `bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`
 
+The following commands are provided to work with the service:
+
+- `node-red-start` - this starts the Node-RED service and displays its log output. Pressing Ctrl-C or closing the window does not stop the service; it keeps running in the background
+- `node-red-stop` - this stops the Node-RED service
+
+
+
+node-red-restart - this stops and restarts the Node-RED service
+node-red-log - this displays the log output of the service
+You can also start the Node-RED service on the Raspberry Pi OS Desktop by selecting the Menu -> Programming -> Node-RED menu option.
 
