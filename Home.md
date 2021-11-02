@@ -57,3 +57,7 @@ The following commands are provided to work with the service:
 You can also start the Node-RED service on the Raspberry Pi OS Desktop by selecting the Menu -> Programming -> Node-RED menu option.
 If you want Node-RED to run when the Pi is turned on, or re-booted, you can enable the service to autostart by running the command:
 - `sudo systemctl enable nodered.service`
+
+To open the dashboard or browsing from another machine you should use the hostname or IP-address of the Pi: 
+`http://<hostname>:1880`. 
+You can find the IP address also by running `hostname -I` on the Pi.
