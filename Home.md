@@ -51,10 +51,9 @@ The following commands are provided to work with the service:
 
 - `node-red-start` - this starts the Node-RED service and displays its log output. Pressing Ctrl-C or closing the window does not stop the service; it keeps running in the background
 - `node-red-stop` - this stops the Node-RED service
+- `node-red-restart` - this stops and restarts the Node-RED service
+- `node-red-log` - this displays the log output of the service
 
-
-
-node-red-restart - this stops and restarts the Node-RED service
-node-red-log - this displays the log output of the service
 You can also start the Node-RED service on the Raspberry Pi OS Desktop by selecting the Menu -> Programming -> Node-RED menu option.
-
+If you want Node-RED to run when the Pi is turned on, or re-booted, you can enable the service to autostart by running the command:
+- `sudo systemctl enable nodered.service`
