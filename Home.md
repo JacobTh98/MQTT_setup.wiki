@@ -35,7 +35,7 @@ To _publish_ or _subscribe_ to a _topic_, you can now use the scripts I provided
 The only thing you have to add is the IP.
 You get it with the command on: 
 - Linux: `ifconfig`
-- Windows: `netstat`
+- Windows: `ipconfig` or `netstat` 
 
 And the standart port `1883`.
 
