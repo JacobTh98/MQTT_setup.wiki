@@ -29,7 +29,7 @@ The command to install it is
 
 ## 3. Publish and Subscribe
 To _publish_ or _subscribe_ to a _topic_, you can now use the scripts I provided in this repository:
-- **mqq_subscribe.py**
+- **mqq_publish.py**
 - **mqq_subscribe.py**
 
 The only thing you have to add is the IP.
